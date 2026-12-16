@@ -26,7 +26,7 @@ that hold up under real load.
 
 | Project | What it does | Stack |
 |---------|-------------|-------|
-| [Mediflow](https://github.com/muharib-0/Mediflow) | Hospital management with AWS Lambda scheduling | Django · PostgreSQL · AWS Lambda |
+| [Mediflow](https://github.com/muharib-0/Mediflow) · [**Live demo**](https://mediflow-demo1.vercel.app) | Multi-clinic SaaS for hospitals and solo doctors: each clinic's data isolated, booking without double-booking, audit-logged medical records | Django · DRF · PostgreSQL · Celery · React · Docker |
 | [Jarnox](https://github.com/muharib-0/jarnox-stock-analyzer) | Stock analysis and visualization | FastAPI · PostgreSQL · Chart.js |
 | [company-finance-project](https://github.com/muharib-0/company-finance-project) |Internal Company finance Software | Python · Django|
 
